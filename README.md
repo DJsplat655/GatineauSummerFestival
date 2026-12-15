@@ -1,2 +1,3 @@
 # GatineauSummerFestival
-Assignment 2 H11, Davyn Mabon Ellis
+Assignment 3 H11, Davyn Mabon Ellis
+https://djsplat655.github.io/GatineauSummerFestival/

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Gatineau Summer Festival Home</title>
+    <link rel="stylesheet" type="text/css" href="styles/site.css">
+    <link rel="icon" type="image/x-icon" href="./images/sun-umbrella.png">
+</head>
+
+<body>
+    <div id="banner">
+        <header>
+            <img src="./images/sun-umbrella.png" alt="sun umbrella" width="50" height="50">
+            <div>
+                <h1>Gatineau Summer Festival</h1>
+                <h2>Where the fun never ends!</h2>
+                <h2>gatineausummerfest.ca</h2>
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./aboutUs.html">About us</a></li>
+                <li><a href="./activities.html">Activities</a></li>
+                <li><a href="./volunteer.html">Volunteer</a></li>
+                <li><a href="./contactUs.html">Contact Us</a></li>
+                <li><a href="./Details.html">Details</a></li>
+                <li><a href="./testimonial.html">Reviews</a></li>
+                <li><a href="./staff.html">Staff</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main id="inputBoxes">
+        <form action="*">
+
+            <label for="name" class="gridItemSpan1">Name(First and Last):</label>
+            <input type="text" id="name" name="name" maxlength="35" class="gridItemSpan2">
+            <label for="email" class="gridItemSpan1">Email:</label>
+            <input type="text" id="email" name="email" maxlength="35" class="gridItemSpan2">
+            <label for="phoneNum" class="gridItemSpan1">Phone Number:</label>
+            <input type="text" id="phoneNum" name="phoneNum" maxlength="14" class="gridItemSpan2">
+
+            <label for="reason" class="gridItemSpan1">Intention for Message:</label>
+            <select name="reason" id="reason">
+                <option value="complaint" class="gridItemSpan2">Complaint</option>
+                <option value="recommendation" class="gridItemSpan2">Recommendations</option>
+                <option value="questions" class="gridItemSpan2">Questions</option>
+                <option value="other" class="gridItemSpan2">Other</option>
+            </select>
+
+            <label class="gridItemSpan1">Related to:</label>
+            <div>
+                <input type="radio" id="employee" name="relation" value="employee" class="gridItemSpan2">
+                <label for="employee">Employee</label>
+                <input type="radio" id="activity" name="relation" value="activity" class="gridItemSpan2">
+                <label for="activity">Activity</label>
+                <input type="radio" id="foodStall" name="relation" value="foodStall" class="gridItemSpan2">
+                <label for="foodStall">Food Stall</label>
+                <input type="radio" id="event" name="relation" value="event" class="gridItemSpan2">
+                <label for="event">The Festival</label>
+            </div>
+
+            <label class="gridItemSpan1">Days Spent at Event:</label>
+            <div>
+                <input type="checkbox" id="1day" name="1day" value="1day" class="gridItemSpan2">
+                <label for="1day">1 Day</label>
+                <input type="checkbox" id="2day" name="2day" value="2day" class="gridItemSpan2">
+                <label for="2day">2 Days</label>
+                <input type="checkbox" id="3day" name="3day" value="more days" class="gridItemSpan2">
+                <label for="3day">More then 2 Days</label>
+            </div>
+
+            <label for="message" class="gridItemSpan1">Message:</label>
+            <input type="text" id="message" name="message" maxlength="255" class="gridItemMessage">
+
+            <input type="submit" value="submit" class="gridItemSpan2">
+
+        </form>
+    </main>
+    <footer>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./aboutUs.html">About us</a></li>
+                    <li><a href="./activities.html">Activities</a></li>
+                    <li><a href="./volunteer.html">Volunteer</a></li>
+                    <li><a href="./contactUs.html">Contact Us</a></li>
+                    <li><a href="./Details.html">Details</a></li>
+                    <li><a href="./testimonial.html">Reviews</a></li>
+                </ul>
+            </nav>
+            <address>
+                <p>
+                    Leamy Lake Park<br>
+                    Gatineau, QC<br>
+                    Canada<br>
+                    J8X3P5
+                </p>
+            </address>
+        </div>
+        <p>Tree icon used from <a
+                href="https://www.flaticon.com/free-icon/sun-umbrella_891911?term=beach&page=1&position=12&origin=search&related_id=891911" target="_blank">flaticon</a>
+        </p>
+    </footer>
+</body>
+
+</html>
